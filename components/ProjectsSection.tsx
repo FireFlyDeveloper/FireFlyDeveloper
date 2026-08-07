@@ -241,8 +241,8 @@ function FeaturedProject({ project }: { project: Project }) {
             ))}
           </div>
         )}
-        <div className="mt-8 grid grid-cols-3 divide-x divide-[var(--color-line)] border-t border-[var(--color-line)] pt-6">
-          <div className="pr-4">
+        <div className="mt-8 grid grid-cols-1 divide-y divide-[var(--color-line)] border-t border-[var(--color-line)] pt-6 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+          <div className="pb-4 sm:pb-0 sm:pr-4">
             <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--color-mute-2)]">
               Repos
             </div>
@@ -250,13 +250,13 @@ function FeaturedProject({ project }: { project: Project }) {
               {project.metric}
             </div>
           </div>
-          <div className="px-4">
+          <div className="px-0 py-4 sm:px-4 sm:py-0">
             <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--color-mute-2)]">
               Path
             </div>
             <div className="mt-1 font-mono text-sm text-[var(--color-ink)]">Edge → Cloud</div>
           </div>
-          <div className="pl-4 text-right">
+          <div className="pt-4 text-right sm:pt-0 sm:pl-4">
             <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--color-mute-2)]">
               Open
             </div>
