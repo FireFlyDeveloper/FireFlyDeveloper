@@ -101,7 +101,7 @@ export default function ContactSection() {
               <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--color-mute-2)]">
                 Currently
               </span>
-              <p className="mt-2 text-sm text-[var(--color-ink)]">BSIT fourth year, 2nd semester</p>
+              <p className="mt-2 text-sm text-[var(--color-ink)]">BSIT fourth year, 1st semester</p>
               <p className="mt-1 text-sm text-[var(--color-mute)]">Batangas State University</p>
             </div>
           </div>
