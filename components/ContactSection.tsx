@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef } from "react";
 import { SlotText } from "slot-text/react";
 
 import SectionHeader from "./SectionHeader";
@@ -28,17 +28,15 @@ const socialLinks = [
 type SlotTextHandle = { set: (t: string) => void; flash: (t: string) => void } | null;
 
 export default function ContactSection() {
-  const [, setHandle] = useState<SlotTextHandle>(null);
+  const slotTextRef = useRef<SlotTextHandle>(null);
 
   const copyEmail = async () => {
     const email = "kimeduardsaludes@icloud.com";
-    const node = document.getElementById("copy-email-slot");
-    const ctrl = node as unknown as SlotTextHandle;
     try {
       await navigator.clipboard.writeText(email);
-      ctrl?.flash("Copied");
+      slotTextRef.current?.flash("Copied");
     } catch {
-      ctrl?.set("Press Ctrl+C");
+      slotTextRef.current?.set("Press Ctrl+C");
     }
   };
 
@@ -82,12 +80,11 @@ export default function ContactSection() {
                 <span aria-live="polite" className="inline-block min-w-[5.5rem] text-left font-mono">
                   <SlotText
                     text="Copy email"
-                    ref={(instance: unknown) =>
-                      setHandle(instance as SlotTextHandle)
-                    }
+                    ref={(instance: unknown) => {
+                      slotTextRef.current = instance as SlotTextHandle;
+                    }}
                   />
                 </span>
-                <span className="font-mono text-[var(--color-mute-2)]" id="copy-email-slot" />
               </button>
             </div>
           </div>
@@ -104,7 +101,7 @@ export default function ContactSection() {
               <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--color-mute-2)]">
                 Currently
               </span>
-              <p className="mt-2 text-sm text-[var(--color-ink)]">BSIT 3rd year, 2nd semester</p>
+              <p className="mt-2 text-sm text-[var(--color-ink)]">BSIT fourth year, 2nd semester</p>
               <p className="mt-1 text-sm text-[var(--color-mute)]">Batangas State University</p>
             </div>
           </div>

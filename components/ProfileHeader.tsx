@@ -28,7 +28,7 @@ export default function ProfileHeader() {
       <div className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-12">
         <div className="md:col-span-5">
           <p className="max-w-[40ch] text-lg leading-relaxed text-[var(--color-mute)]">
-            I build production web systems, IoT platforms, and automation pipelines. Third-year BSIT at Batangas State, shipping from Balayan, PH.
+            I build production web systems, IoT platforms, and automation pipelines. Fourth-year BSIT at Batangas State, shipping from Balayan, PH.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -63,7 +63,7 @@ export default function ProfileHeader() {
 
       <dl className="mt-20 grid grid-cols-2 gap-6 border-t border-[var(--color-line)] pt-8 sm:grid-cols-4">
         {[
-          { dt: "Year", dd: "3rd, BSIT" },
+          { dt: "Year", dd: "4th, BSIT" },
           { dt: "Projects", dd: "14 shipped" },
           { dt: "Stack layers", dd: "Web · Edge · Cloud" },
           { dt: "Response time", dd: "< 24h" },

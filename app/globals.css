@@ -17,7 +17,7 @@
   --color-accent-soft: oklch(0.94 0.04 35);
 
   --ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
-  --eize-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 :root {
@@ -101,9 +101,9 @@ body {
   transform: translateY(16px);
   filter: blur(6px);
   transition:
-    opacity 800ms var(--eize-soft),
-    transform 800ms var(--eize-soft),
-    filter 800ms var(--eize-soft);
+    opacity 800ms var(--ease-soft),
+    transform 800ms var(--ease-soft),
+    filter 800ms var(--ease-soft);
   will-change: opacity, transform, filter;
 }
 .reveal.is-in {
@@ -112,11 +112,19 @@ body {
   filter: blur(0);
 }
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .reveal {
     opacity: 1;
     transform: none;
     filter: none;
     transition: none;
+  }
+
+  .animate-ping {
+    animation: none;
   }
 }
 
@@ -143,7 +151,7 @@ body {
           mask-composite: exclude;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 400ms var(--eize-soft);
+  transition: opacity 400ms var(--ease-soft);
   z-index: 1;
 }
 .spotlight:hover::before {

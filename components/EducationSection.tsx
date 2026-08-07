@@ -7,7 +7,7 @@ const educationHistory = [
     period: "2022 - Present",
     details: "Bachelor of Science in Information Technology",
     current: true,
-    highlight: "Third year, second semester. Transferred in from BS Industrial Technology.",
+    highlight: "Fourth year, second semester. Transferred in from BS Industrial Technology.",
   },
   {
     school: "Batangas State University, Balayan Campus",
